@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\epicp\\source\\repos\\pr6.3.rec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0906A9CE-0D21-4F8E-8C6A-C84B8F0AAE32}|pr6.3.rec\\pr6.3.rec.vcxproj|C:\\Users\\epicp\\source\\repos\\pr6.3.rec\\pr6.3.rec\\pr6.3.rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0906A9CE-0D21-4F8E-8C6A-C84B8F0AAE32}|pr6.3.rec\\pr6.3.rec.vcxproj|solutionrelative:pr6.3.rec\\pr6.3.rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Users\\epicp\\source\\repos\\pr6.3.rec\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\epicp\\source\\repos\\pr6.3.rec\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\epicp\\source\\repos\\pr6.3.rec\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-06T08:02:57.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "pr6.3.rec.cpp",
+              "DocumentMoniker": "C:\\Users\\epicp\\source\\repos\\pr6.3.rec\\pr6.3.rec\\pr6.3.rec.cpp",
+              "RelativeDocumentMoniker": "pr6.3.rec\\pr6.3.rec.cpp",
+              "ToolTip": "C:\\Users\\epicp\\source\\repos\\pr6.3.rec\\pr6.3.rec\\pr6.3.rec.cpp",
+              "RelativeToolTip": "pr6.3.rec\\pr6.3.rec.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-06T07:53:01.412Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
